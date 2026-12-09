@@ -1,0 +1,6 @@
+{
+  "name": "Remix Taskline",
+  "description": "Offline-first cross-platform to-do list manager with due dates, priorities, categories, local reminders, dark mode, and JSON backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
